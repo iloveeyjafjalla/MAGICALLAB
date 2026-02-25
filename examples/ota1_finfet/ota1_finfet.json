@@ -1,0 +1,7 @@
+{
+    "spectre_netlist" : "ota1.sp",
+    "resultDir" : "./",
+    "techfile"  : "../FinFET14nm_Mock_PDK/mock.techfile",
+    "simple_tech_file" :  "../FinFET14nm_Mock_PDK/techfile.simple",
+    "lef" : "../FinFET14nm_Mock_PDK/mock.lef"
+}
