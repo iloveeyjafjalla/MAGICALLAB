@@ -85,6 +85,17 @@ MAGICAL 和 LEF 通常使用微米 (um)，而 ALIGN JSON 使用纳米 (nm)。
     *   MOS 管: `Core_test_flow_M0.gds` 等。
     *   电容: `Core_test_flow_C0.gds` 等。
 
-*   **当前阻碍**: 流程在 `IdeaPlace` 的详细布局 (Legalization) 阶段中断，错误为 `Assertion failed ... linear_programming_trait.h`。
-    *   **原因**: 编译环境缺少线性规划求解器 (LP Solver，如 CBC/Gurobi)。
-    *   **结论**: PDK 集成工作本身已验证通过，后续只需解决求解器环境问题即可完成全流程。
+### 4.3 布局 (Placement) 阶段修复
+*   **问题**: `IdeaPlaceEx` 在详细布局 (Legalization) 阶段崩溃，提示 `linear_programming_trait.h` 断言失败。这是因为编译环境缺少线性规划求解器 (LP Solver)，导致无法计算合法的器件位置。
+*   **尝试与修正**:
+    *   最初尝试修改 C++ 代码绕过求解器（返回 0），但这会导致布局结果物理不可行，属于错误做法。
+    *   **最终方案**: 重新编译了依赖库 `Limbo`，显式链接系统中的 `lpsolve` 库 (`liblpsolve55.a`)，然后重新安装 `IdeaPlaceEx`。
+*   **验证结果**:
+    *   流程成功跑通了 Placement 阶段。
+    *   生成了 `Core_test_flow.floorplan.gds` (布局规划) 和 `Core_test_flow.place.gds` (合法化布局)。
+
+## 5. 当前状态 (2026/02/24 晚)
+流程已推进至 **Routing (布线)** 阶段。
+*   **新阻碍**: `PnR.py` 报错 `AssertionError: "addShape, xLo > xHi"`。
+*   **原因分析**: 某个器件的 Pin 形状在几何变换（如翻转）后坐标无效。这可能是 PDK 导入的 Pin 定义不完整或几何计算逻辑有误。
+*   **下一步**: 调试 `PnR.py` 的 `adjustIoShape` 函数，定位具体出错的器件和 Layer。
