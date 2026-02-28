@@ -133,6 +133,8 @@ def generate_techfile_simple(data):
     all_layers = []
     for layer_info in abstraction:
         layer = layer_info.get("Layer")
+        if layer in LAYER_MAP:
+            layer = LAYER_MAP[layer]
         gds_no = layer_info.get("GdsLayerNo")
         if layer and gds_no is not None:
             all_layers.append({"Layer": layer, "GdsLayerNo": gds_no})
@@ -162,16 +164,36 @@ def generate_techfile_simple(data):
 def generate_mock_techfile(data):
     output_path = os.path.join(OUTPUT_DIR, "mock.techfile")
     abstraction = data.get("Abstraction", [])
-    abstraction.sort(key=lambda x: x.get("GdsLayerNo", 9999))
+    
+    # Create a local list
+    all_layers = []
+    for layer_info in abstraction:
+        layer = layer_info.get("Layer")
+        if layer in LAYER_MAP:
+            layer = LAYER_MAP[layer]
+        gds_no = layer_info.get("GdsLayerNo")
+        if layer and gds_no is not None:
+            all_layers.append({"Layer": layer, "GdsLayerNo": gds_no})
+
+    # Add hardcoded extra layers
+    extras = [
+        ("MOMDMY", 200), ("DMEXCL", 201), ("OD_25", 202),
+        ("VTL_N", 203), ("VTL_P", 204), ("VTH_N", 205), ("VTH_P", 206),
+        ("LVSDMY", 207), ("NT_N", 208)
+    ]
+    for name, num in extras:
+        all_layers.append({"Layer": name, "GdsLayerNo": num})
+
+    all_layers.sort(key=lambda x: x["GdsLayerNo"])
+
     with open(output_path, 'w') as f:
         f.write("techLayers(\n")
         f.write(" ;( techLayer       number  abbreviation     )\n")
         f.write(" ;( ---------       ------  ------------     )\n")
-        for layer_info in abstraction:
+        for layer_info in all_layers:
             layer = layer_info.get("Layer")
             gds_no = layer_info.get("GdsLayerNo")
-            if layer and gds_no is not None:
-                f.write(f"  ( {layer:<16} {gds_no:<6} {layer:<16} )\n")
+            f.write(f"  ( {layer:<16} {gds_no:<6} {layer:<16} )\n")
         f.write(")\n")
     print(f"Generated {output_path}")
 
@@ -182,6 +204,7 @@ def generate_magical_db(data):
     for layer_info in abstraction:
         layer = layer_info.get("Layer")
         if not layer: continue
+        if layer in LAYER_MAP: layer = LAYER_MAP[layer]
         direction = layer_info.get("Direction")
         pitch = layer_info.get("Pitch")
         width = layer_info.get("Width")
@@ -211,9 +234,11 @@ def generate_lef(data):
         for layer_info in abstraction:
             layer = layer_info.get("Layer")
             if not layer: continue
+            if layer in LAYER_MAP: layer = LAYER_MAP[layer]
             f.write(f"LAYER {layer}\n")
             is_routing = "Pitch" in layer_info and "Width" in layer_info and "Direction" in layer_info
             is_via = layer.startswith("V") and len(layer) <= 3
+            if "VIA" in layer: is_via = True
             if "Stack" in layer_info: is_via = True
             if is_routing:
                 f.write("  TYPE ROUTING ;\n")

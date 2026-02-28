@@ -1,0 +1,619 @@
+[WRN 2026-02-27 20:36:45     3 sec]  Ideaplace: Using file parser readSymFile. This is designed for internal debugging only and may not be kept maintained 
+========================================================
+    MAGICAL: Machine Generated Analog IC Layout            
+        https://github.com/magical-eda/MAGICAL
+========================================================
+[I] parameters = {'spectre_netlist': 'ota1.sp', 'hspice_netlist': None, 'simple_tech_file': '../FinFET14nm_Mock_PDK/techfile.simple', 'resultDir': './'}
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.065992, 2.1159999999999997] [-0.016, -0.016]
+[2.0159920000000002, 2.066] [-0.016, -0.016]
+Pin location not legal
+[4.815981, -0.016] [-0.016, -0.016]
+[4.765981, -0.066] [-0.016, -0.016]
+Pin location not legal
+[4.815981, -0.016] [-0.016, -0.016]
+[4.765981, -0.066] [-0.016, -0.016]
+Pin location not legal
+[3.815985, -0.016] [-0.016, -0.016]
+[3.765985, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.315995, -0.016] [-0.016, -0.016]
+[1.265995, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.315995, -0.016] [-0.016, -0.016]
+[1.265995, -0.066] [-0.016, -0.016]
+Pin location not legal
+[0.565998, 2.1159999999999997] [-0.016, -0.016]
+[0.515998, 2.066] [-0.016, -0.016]
+Pin location not legal
+[0.565998, 2.1159999999999997] [-0.016, -0.016]
+[0.515998, 2.066] [-0.016, -0.016]
+Pin location not legal
+[0.8159970000000001, -0.016] [-0.016, -0.016]
+[0.765997, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.0659960000000002, 2.1159999999999997] [-0.016, -0.016]
+[1.0159960000000001, 2.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.065992, 2.1159999999999997] [-0.016, -0.016]
+[2.0159920000000002, 2.066] [-0.016, -0.016]
+Pin location not legal
+[4.815981, -0.016] [-0.016, -0.016]
+[4.765981, -0.066] [-0.016, -0.016]
+Pin location not legal
+[4.815981, -0.016] [-0.016, -0.016]
+[4.765981, -0.066] [-0.016, -0.016]
+Pin location not legal
+[3.815985, -0.016] [-0.016, -0.016]
+[3.765985, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.315995, -0.016] [-0.016, -0.016]
+[1.265995, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.315995, -0.016] [-0.016, -0.016]
+[1.265995, -0.066] [-0.016, -0.016]
+Pin location not legal
+[0.565998, 2.1159999999999997] [-0.016, -0.016]
+[0.515998, 2.066] [-0.016, -0.016]
+Pin location not legal
+[0.565998, 2.1159999999999997] [-0.016, -0.016]
+[0.515998, 2.066] [-0.016, -0.016]
+Pin location not legal
+[0.8159970000000001, -0.016] [-0.016, -0.016]
+[0.765997, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.0659960000000002, 2.1159999999999997] [-0.016, -0.016]
+[1.0159960000000001, 2.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[2.8159889999999996, -0.016] [-0.016, -0.016]
+[2.765989, -0.066] [-0.016, -0.016]
+Pin location not legal
+[1.815993, -0.016] [-0.016, -0.016]
+[1.765993, -0.066] [-0.016, -0.016]
+Pin location not legal
+PnR: working on  Core_test_flow
+add pin 0 to cell Core_test_flow_MP1c
+add pin 1 to cell Core_test_flow_MP1c
+add pin 2 to cell Core_test_flow_MP1c
+add pin 3 to cell Core_test_flow_MP1c
+add pin 0 to cell Core_test_flow_M20
+add pin 1 to cell Core_test_flow_M20
+add pin 2 to cell Core_test_flow_M20
+add pin 3 to cell Core_test_flow_M20
+add pin 0 to cell Core_test_flow_M7
+add pin 1 to cell Core_test_flow_M7
+add pin 2 to cell Core_test_flow_M7
+add pin 3 to cell Core_test_flow_M7
+add pin 0 to cell Core_test_flow_M5
+add pin 1 to cell Core_test_flow_M5
+add pin 2 to cell Core_test_flow_M5
+add pin 3 to cell Core_test_flow_M5
+add pin 0 to cell Core_test_flow_MP1a
+add pin 1 to cell Core_test_flow_MP1a
+add pin 2 to cell Core_test_flow_MP1a
+add pin 3 to cell Core_test_flow_MP1a
+add pin 0 to cell Core_test_flow_MP1b
+add pin 1 to cell Core_test_flow_MP1b
+add pin 2 to cell Core_test_flow_MP1b
+add pin 3 to cell Core_test_flow_MP1b
+add pin 0 to cell Core_test_flow_C1
+add pin 1 to cell Core_test_flow_C1
+add pin 0 to cell Core_test_flow_C0
+add pin 1 to cell Core_test_flow_C0
+add pin 0 to cell Core_test_flow_M10
+add pin 1 to cell Core_test_flow_M10
+add pin 2 to cell Core_test_flow_M10
+add pin 0 to cell Core_test_flow_M9
+add pin 1 to cell Core_test_flow_M9
+add pin 2 to cell Core_test_flow_M9
+add pin 0 to cell Core_test_flow_M6
+add pin 1 to cell Core_test_flow_M6
+add pin 2 to cell Core_test_flow_M6
+add pin 0 to cell Core_test_flow_M13
+add pin 1 to cell Core_test_flow_M13
+add pin 2 to cell Core_test_flow_M13
+add pin 0 to cell Core_test_flow_M12
+add pin 1 to cell Core_test_flow_M12
+add pin 2 to cell Core_test_flow_M12
+add pin 0 to cell Core_test_flow_M11
+add pin 1 to cell Core_test_flow_M11
+add pin 2 to cell Core_test_flow_M11
+add pin 0 to cell Core_test_flow_M4
+add pin 1 to cell Core_test_flow_M4
+add pin 2 to cell Core_test_flow_M4
+add pin 0 to cell Core_test_flow_M19
+add pin 1 to cell Core_test_flow_M19
+add pin 2 to cell Core_test_flow_M19
+add pin 3 to cell Core_test_flow_M19
+add pin 0 to cell Core_test_flow_M17
+add pin 1 to cell Core_test_flow_M17
+add pin 2 to cell Core_test_flow_M17
+add pin 3 to cell Core_test_flow_M17
+add pin 0 to cell Core_test_flow_M15
+add pin 1 to cell Core_test_flow_M15
+add pin 2 to cell Core_test_flow_M15
+add pin 3 to cell Core_test_flow_M15
+add pin 0 to cell Core_test_flow_M25
+add pin 1 to cell Core_test_flow_M25
+add pin 2 to cell Core_test_flow_M25
+add pin 3 to cell Core_test_flow_M25
+add pin 0 to cell Core_test_flow_M23
+add pin 1 to cell Core_test_flow_M23
+add pin 2 to cell Core_test_flow_M23
+add pin 3 to cell Core_test_flow_M23
+add pin 0 to cell Core_test_flow_M3
+add pin 1 to cell Core_test_flow_M3
+add pin 2 to cell Core_test_flow_M3
+add pin 3 to cell Core_test_flow_M3
+add pin 0 to cell Core_test_flow_M1
+add pin 1 to cell Core_test_flow_M1
+add pin 2 to cell Core_test_flow_M1
+add pin 3 to cell Core_test_flow_M1
+add pin 0 to cell Core_test_flow_M18
+add pin 1 to cell Core_test_flow_M18
+add pin 2 to cell Core_test_flow_M18
+add pin 3 to cell Core_test_flow_M18
+add pin 0 to cell Core_test_flow_M0
+add pin 1 to cell Core_test_flow_M0
+add pin 2 to cell Core_test_flow_M0
+add pin 0 to cell Core_test_flow_M2
+add pin 1 to cell Core_test_flow_M2
+add pin 2 to cell Core_test_flow_M2
+computeAndAddPowerCurrentFlow
+allocate signal path 0
+add pin to signal path 0 Core_test_flow_MP1c 2
+add pin to signal path 0 Core_test_flow_MP1c 0
+add pin to signal path 0 Core_test_flow_M15 2
+add pin to signal path 0 Core_test_flow_M15 0
+add pin to signal path 0 Core_test_flow_M13 0
+add pin to signal path 0 Core_test_flow_M13 2
+allocate signal path [DBG 2026-02-27 20:36:45     3 sec]  mark net VSS as vss 
+[WRN 2026-02-27 20:36:45     3 sec]  Ideaplace: Using file parser readSymNetFile. This is designed for internal debugging only and may not be kept maintained 
+[INF 2026-02-27 20:36:45     3 sec]  Symnet parser: reading ./Core_test_flow.symnet...
+[INF 2026-02-27 20:36:45     3 sec]  ParserSymNet:: left net intm 11
+, right net intp 12
+[INF 2026-02-27 20:36:45     3 sec]  ParserSymNet:: left net INP 1
+, right net INM 0
+[INF 2026-02-27 20:36:45     3 sec]  ParserSymNet:: left net OUTP 3
+, right net OUTM 2
+[INF 2026-02-27 20:36:45     3 sec]  ParserSymNet:: left net net047 14
+, right net net037 13
+[INF 2026-02-27 20:36:45     0 sec]  Ideaplace: Entering global placement...
+[INF 2026-02-27 20:36:45     0 sec]  NlpWnconj::initBoundaryParams: automatical set boundary to be Box:x = [-7.98436,7.98436];y = [-9.39336,9.39336]: 
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 0 Core_test_flow_MP1c  pin 0 0-> cell 17 Core_test_flow_M15 pin 59 2 -> cell 17 Core_test_flow_M15 pin 57 0 -> cell 11 Core_test_flow_M13 -> pin 37  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 0 Core_test_flow_MP1c  pin 0 0-> cell 16 Core_test_flow_M17 pin 55 2 -> cell 16 Core_test_flow_M17 pin 53 0 -> cell 12 Core_test_flow_M12 -> pin 40  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 1 Core_test_flow_M20  pin 4 0-> cell 22 Core_test_flow_M18 pin 79 2 -> cell 22 Core_test_flow_M18 pin 77 0 -> cell 11 Core_test_flow_M13 -> pin 37  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 1 Core_test_flow_M20  pin 4 0-> cell 15 Core_test_flow_M19 pin 51 2 -> cell 15 Core_test_flow_M19 pin 49 0 -> cell 12 Core_test_flow_M12 -> pin 40  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 4 Core_test_flow_MP1a  pin 16 0-> cell 24 Core_test_flow_M2 pin 84 0 -> cell 24 Core_test_flow_M2 pin 86 2 -> cell 8 Core_test_flow_M10 -> pin 28  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 4 Core_test_flow_MP1a  pin 16 0-> cell 24 Core_test_flow_M2 pin 84 0 -> cell 24 Core_test_flow_M2 pin 86 2 -> cell 13 Core_test_flow_M11 -> pin 43  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 5 Core_test_flow_MP1b  pin 20 0-> cell 23 Core_test_flow_M0 pin 81 0 -> cell 23 Core_test_flow_M0 pin 83 2 -> cell 8 Core_test_flow_M10 -> pin 28  0
+[DBG 2026-02-27 20:36:45     0 sec]  SigPathMgr: add cell 5 Core_test_flow_MP1b  pin 20 0-> cell 23 Core_test_flow_M0 pin 81 0 -> cell 23 Core_test_flow_M0 pin 83 2 -> cell 13 Core_test_flow_M11 -> pin 43  0
+[INF 2026-02-27 20:36:45     0 sec]  Ideaplace global placement:: number of operators 337, hpwl 16 ovl 300 oob 0 asym 3 sigFlow 0 power 2 crf 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 0 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 1 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 2 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 3 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 4 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 5 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 6 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 7 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 8 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 9 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 10 
+[INF 2026-02-27 20:36:45     0 sec]  First order NLP: iter 11 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 12 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 13 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 14 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 15 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 16 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 17 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 18 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 19 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 20 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 21 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 22 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 23 
+[INF 2026-02-27 20:36:46     1 sec]  First order NLP: iter 24 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 25 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 26 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 27 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 28 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 29 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 30 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 31 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 32 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 33 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 34 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 35 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 36 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 37 
+[INF 2026-02-27 20:36:47     2 sec]  First order NLP: iter 38 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 39 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 40 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 41 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 42 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 43 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 44 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 45 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 46 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 47 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 48 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 49 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 50 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 51 
+[INF 2026-02-27 20:36:48     3 sec]  First order NLP: iter 52 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 53 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 54 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 55 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 56 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 57 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 58 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 59 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 60 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 61 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 62 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 63 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 64 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 65 
+[INF 2026-02-27 20:36:49     4 sec]  First order NLP: iter 66 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 67 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 68 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 69 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 70 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 71 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 72 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 73 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 74 
+[INF 2026-02-27 20:36:50     5 sec]  First order NLP: iter 75 
+[INF 2026-02-27 20:36:50     5 sec]  Ideaplace: Entering legalization and detailed placement...
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: legalize horizontal LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: legalize vertical LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-02-27 20:36:50     5 sec]  LP legalization solver: LP optimal 
+[INF 2026-02-27 20:36:50     5 sec]  Ideaplace: Assigning IO pin...
+[INF 2026-02-27 20:36:50     5 sec]  IdeaPlaceEx:: HPWL 305131 
+[INF 2026-02-27 20:36:50     5 sec]  IdeaPlaceEx:: HPWL with virtual pin: 305131 
+[INF 2026-02-27 20:36:50     5 sec]  
+
+
+OVERFLOW: crf 33784 
+ HPWL: path 0 
+ 
+
+[INF 2026-02-27 20:36:50     5 sec]  Ideaplace: Aligning the placement to grid...
+[INF 2026-02-27 20:36:50     5 sec]  Align to grid 82 
+[INF 2026-02-27 20:36:50     5 sec]  Alignment symaxis 39483 
+[INF 2026-02-27 20:36:50     5 sec]  Ideaplace: finished alignment
+[INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 0 Core_test_flow_MP1c center 39483 19352
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 1 Core_test_flow_M20 center 39483 22468
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 2 Core_test_flow_M7 center 41123 25584
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 3 Core_test_flow_M5 center 37843 25584
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 4 Core_test_flow_MP1a center 33169 22468
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 5 Core_test_flow_MP1b center 45797 22468
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 6 Core_test_flow_C1 center 60147 10865
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 7 Core_test_flow_C0 center 18819 10865
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 8 Core_test_flow_M10 center 39483 13120
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 9 Core_test_flow_M9 center 43665 10004
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 10 Core_test_flow_M6 center 35301 10004
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 11 Core_test_flow_M13 center 37515 10004
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 12 Core_test_flow_M12 center 41451 10004
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 13 Core_test_flow_M11 center 39483 10004
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 14 Core_test_flow_M4 center 43829 16236
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 15 Core_test_flow_M19 center 37843 16236
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 16 Core_test_flow_M17 center 43665 13120
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 17 Core_test_flow_M15 center 35301 13120
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 18 Core_test_flow_M25 center 47847 19352
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 19 Core_test_flow_M23 center 31119 19352
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 20 Core_test_flow_M3 center 35301 19352
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 21 Core_test_flow_M1 center 43665 19352
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 22 Core_test_flow_M18 center 41123 16236
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 23 Core_test_flow_M0 center 54079 24026
+ [INF 2026-02-27 20:36:50     5 sec]  IDEAPLACE::align cell 24 Core_test_flow_M2 center 24887 24026
+ [INF 2026-02-27 20:36:51    10 sec]  Flow::GdsWriter:: Write circuit Core_test_flow layout to ./Core_test_flow.place.gds 
+[INF 2026-02-27 20:36:51    10 sec]  Flow::GdsWriter:: Write circuit Core_test_flow layout to ./Core_test_flow.place.gds 
+
+
+/home/a/magical/MAGICAL/flow/python/S3DET.py:306: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  if self.graph.nodes[node]['nodetype'] is 'pow':
+/home/a/magical/MAGICAL/flow/python/S3DET.py:308: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  elif self.graph.nodes[node]['nodetype'] is 'net':
+/home/a/.local/lib/python3.8/site-packages/numpy/core/getlimits.py:518: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  setattr(self, word, getattr(machar, word).flat[0])
+/home/a/.local/lib/python3.8/site-packages/numpy/core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  return self._float_to_str(self.smallest_subnormal)
+/home/a/.local/lib/python3.8/site-packages/numpy/core/getlimits.py:518: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
+  setattr(self, word, getattr(machar, word).flat[0])
+/home/a/.local/lib/python3.8/site-packages/numpy/core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
+  return self._float_to_str(self.smallest_subnormal)
+/home/a/magical/MAGICAL/flow/python/Router.py:40: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(net.name == line[0], "Error in .dumb file")
+1
+add pin to signal path 1 Core_test_flow_MP1c 2
+add pin to signal path 1 Core_test_flow_MP1c 0
+add pin to signal path 1 Core_test_flow_M17 2
+add pin to signal path 1 Core_test_flow_M17 0
+add pin to signal path 1 Core_test_flow_M12 0
+add pin to signal path 1 Core_test_flow_M12 2
+allocate signal path 2
+add pin to signal path 2 Core_test_flow_M20 2
+add pin to signal path 2 Core_test_flow_M20 0
+add pin to signal path 2 Core_test_flow_M18 2
+add pin to signal path 2 Core_test_flow_M18 0
+add pin to signal path 2 Core_test_flow_M13 0
+add pin to signal path 2 Core_test_flow_M13 2
+allocate signal path 3
+add pin to signal path 3 Core_test_flow_M20 2
+add pin to signal path 3 Core_test_flow_M20 0
+add pin to signal path 3 Core_test_flow_M19 2
+add pin to signal path 3 Core_test_flow_M19 0
+add pin to signal path 3 Core_test_flow_M12 0
+add pin to signal path 3 Core_test_flow_M12 2
+allocate signal path 4
+add pin to signal path 4 Core_test_flow_M7 2
+add pin to signal path 4 Core_test_flow_M7 0
+add pin to signal path 4 Core_test_flow_M4 0
+add pin to signal path 4 Core_test_flow_M4 2
+allocate signal path 5
+add pin to signal path 5 Core_test_flow_MP1a 2
+add pin to signal path 5 Core_test_flow_MP1a 0
+add pin to signal path 5 Core_test_flow_M2 0
+add pin to signal path 5 Core_test_flow_M2 2
+add pin to signal path 5 Core_test_flow_M10 0
+add pin to signal path 5 Core_test_flow_M10 2
+allocate signal path 6
+add pin to signal path 6 Core_test_flow_MP1a 2
+add pin to signal path 6 Core_test_flow_MP1a 0
+add pin to signal path 6 Core_test_flow_M2 0
+add pin to signal path 6 Core_test_flow_M2 2
+add pin to signal path 6 Core_test_flow_M11 0
+add pin to signal path 6 Core_test_flow_M11 2
+allocate signal path 7
+add pin to signal path 7 Core_test_flow_MP1b 2
+add pin to signal path 7 Core_test_flow_MP1b 0
+add pin to signal path 7 Core_test_flow_M0 0
+add pin to signal path 7 Core_test_flow_M0 2
+add pin to signal path 7 Core_test_flow_M10 0
+add pin to signal path 7 Core_test_flow_M10 2
+allocate signal path 8
+add pin to signal path 8 Core_test_flow_MP1b 2
+add pin to signal path 8 Core_test_flow_MP1b 0
+add pin to signal path 8 Core_test_flow_M0 0
+add pin to signal path 8 Core_test_flow_M0 2
+add pin to signal path 8 Core_test_flow_M11 0
+add pin to signal path 8 Core_test_flow_M11 2
+allocate signal path 9
+add pin to signal path 9 Core_test_flow_M3 2
+add pin to signal path 9 Core_test_flow_M3 0
+add pin to signal path 9 Core_test_flow_M6 0
+add pin to signal path 9 Core_test_flow_M6 2
+allocate signal path 10
+add pin to signal path 10 Core_test_flow_M1 2
+add pin to signal path 10 Core_test_flow_M1 0
+add pin to signal path 10 Core_test_flow_M9 0
+add pin to signal path 10 Core_test_flow_M9 2
+placement finished:  Core_test_flow runtime 5.672979116439819
+origin,  4141 4100
+node  Core_test_flow_MP1c 34358 14186
+Core_test_flow_MP1c Core_test_flow_MP1c 34358 14186 PLACEMENT
+node  Core_test_flow_M20 34358 17302
+Core_test_flow_M20 Core_test_flow_M20 34358 17302 PLACEMENT
+node  Core_test_flow_M7 35998 20418
+Core_test_flow_M7 Core_test_flow_M7 35998 20418 PLACEMENT
+node  Core_test_flow_M5 32718 20418
+Core_test_flow_M5 Core_test_flow_M5 32718 20418 PLACEMENT
+node  Core_test_flow_MP1a 26486 17302
+Core_test_flow_MP1a Core_test_flow_MP1a 26486 17302 PLACEMENT
+node  Core_test_flow_MP1b 39196 17302
+Core_test_flow_MP1b Core_test_flow_MP1b 39196 17302 PLACEMENT
+node  Core_test_flow_C1 41328 0
+Core_test_flow_C1 Core_test_flow_C1 41328 0 PLACEMENT
+node  Core_test_flow_C0 0 0
+Core_test_flow_C0 Core_test_flow_C0 0 0 PLACEMENT
+node  Core_test_flow_M10 33374 7954
+Core_test_flow_M10 Core_test_flow_M10 33374 7954 PLACEMENT
+node  Core_test_flow_M9 38786 4838
+Core_test_flow_M9 Core_test_flow_M9 38786 4838 PLACEMENT
+node  Core_test_flow_M6 30422 4838
+Core_test_flow_M6 Core_test_flow_M6 30422 4838 PLACEMENT
+node  Core_test_flow_M13 33128 4838
+Core_test_flow_M13 Core_test_flow_M13 33128 4838 PLACEMENT
+node  Core_test_flow_M12 37064 4838
+Core_test_flow_M12 Core_test_flow_M12 37064 4838 PLACEMENT
+node  Core_test_flow_M11 34850 4838
+Core_test_flow_M11 Core_test_flow_M11 34850 4838 PLACEMENT
+node  Core_test_flow_M4 39196 11070
+Core_test_flow_M4 Core_test_flow_M4 39196 11070 PLACEMENT
+node  Core_test_flow_M19 32718 11070
+Core_test_flow_M19 Core_test_flow_M19 32718 11070 PLACEMENT
+node  Core_test_flow_M17 38540 7954
+Core_test_flow_M17 Core_test_flow_M17 38540 7954 PLACEMENT
+node  Core_test_flow_M15 30176 7954
+Core_test_flow_M15 Core_test_flow_M15 30176 7954 PLACEMENT
+node  Core_test_flow_M25 42230 14186
+Core_test_flow_M25 Core_test_flow_M25 42230 14186 PLACEMENT
+node  Core_test_flow_M23 25502 14186
+Core_test_flow_M23 Core_test_flow_M23 25502 14186 PLACEMENT
+node  Core_test_flow_M3 29684 14186
+Core_test_flow_M3 Core_test_flow_M3 29684 14186 PLACEMENT
+node  Core_test_flow_M1 38048 14186
+Core_test_flow_M1 Core_test_flow_M1 38048 14186 PLACEMENT
+node  Core_test_flow_M18 35998 11070
+Core_test_flow_M18 Core_test_flow_M18 35998 11070 PLACEMENT
+node  Core_test_flow_M0 45510 17384
+Core_test_flow_M0 Core_test_flow_M0 45510 17384 PLACEMENT
+node  Core_test_flow_M2 16318 17384
+Core_test_flow_M2 Core_test_flow_M2 16318 17384 PLACEMENT
+Adding GuardRing to Cell
+origin 4141 4100
+addPowerStripe length  70726 71415
+width 71579
+width 71586
+fWidth 71.586
+width,  71.74999999999999 height 1.558 vdd offset -0.5329999999999969 23.326
+width,  71.74999999999999 height 1.558 vss offset -0.5329999999999969 -2.337
+generated vdd
+generated vss
+
+
+
+
+ add vdd 
+adjust bbox  535 -23325 71215 24885
+
+
+
+
+ add vss 
+adjust bbox  535 2335 71215 -780
+PnR: placement finished  Core_test_flow
+runtime  8.570537090301514
+runtime,  5.672979116439819
+DEBUG: Skipping empty shape for conNet=0, iopinidx=0, conLayer=4294967294, ioshape=0, 0, 0, 0
+DEBUG: Skipping empty shape for conNet=0, iopinidx=0, conLayer=4294967294, ioshape=0, 0, 0, 0
+addPin 0 False 0
+addShape2Pin 0 0 90988 45068 108764 45132
+addPin 1 False 0
+addShape2Pin 1 0 32604 45068 50380 45132
+addPin 2 False 0
+addShape2Pin 2 2 82624 -32 141400 248
+addPin 3 False 0
+addShape2Pin 3 0 77992 9480 80056 9544
+addPin 4 False 0
+addShape2Pin 4 0 76468 28176 81532 28240
+addPin 5 False 0
+addShape2Pin 5 0 71964 26372 76028 26436
+addPin 6 False 0
+addShape2Pin 6 2 -32 -32 58744 248
+addPin 7 False 0
+addShape2Pin 7 0 61312 9480 63376 9544
+addPin 8 False 0
+addShape2Pin 8 0 60320 20140 64384 20204
+addPin 9 False 0
+addShape2Pin 9 0 59836 28176 64900 28240
+addPin 10 False 0
+addShape2Pin 10 0 68684 32604 72748 32668
+addPin 11 False 0
+addShape2Pin 11 0 68684 38836 72748 38900
+addPin 12 False 0
+addShape2Pin 12 0 71900 45068 75964 45132
+addPin 13 False 0
+addShape2Pin 13 0 65404 45068 69468 45132
+addPin 14 False 0
+addShape2Pin 14 0 52940 38836 63004 38900
+addPin 15 False 0
+addShape2Pin 15 0 78364 38836 88428 38900
+addPin 16 True 0
+addShape2Pin 16 5 68028 27848 73340 27912
+addPin 17 True 0
+addShape2Pin 17 5 68028 34080 73340 34144
+addPin 18 True 0
+addShape2Pin 18 5 71308 40312 76620 40376
+addPin 19 True 0
+addShape2Pin 19 5 64748 40312 70060 40376
+addPin 20 True 0
+addShape2Pin 20 5 52284 34080 63664 34144
+addPin 21 True 0
+addShape2Pin 21 5 77704 34080 89084 34144
+addPin 22 True 0
+addShape2Pin 22 5 64748 21616 70060 21680
+addPin 23 True 0
+addShape2Pin 23 5 76392 15384 81704 15448
+addPin 24 True 0
+addShape2Pin 24 5 59664 15384 64976 15448
+addPin 25 True 0
+addShape2Pin 25 5 83772 27848 91052 27912
+addPin 26 True 0
+addShape2Pin 26 5 50316 27848 57596 27912
+addPin 27 True 0
+addShape2Pin 27 5 58680 27848 65960 27912
+addPin 28 True 0
+addShape2Pin 28 5 75408 27848 82688 27912
+addPin 29 True 0
+addShape2Pin 29 5 71308 21616 76620 21680
+addPin 30 True 0
+DEBUG adjustIoShape: xLo=0, xHi=0
+Parsing LEF file ../FinFET14nm_Mock_PDK/mock.lef
+Parsing Tech file ../FinFET14nm_Mock_PDK/mock.techfile
+Parsing placement GDS layout file ./Core_test_flow.place.gds
+AcsMgr::computeAcs Start Access Points Generation
+Traceback (most recent call last):
+  File "../../flow/python/Magical.py", line 46, in <module>
+    flow.run()
+  File "/home/a/magical/MAGICAL/flow/python/Flow.py", line 38, in run
+    pnr.routeOnly()
+  File "/home/a/magical/MAGICAL/flow/python/PnR.py", line 71, in routeOnly
+    self.runRoute(self.cktIdx, self.dirname)
+  File "/home/a/magical/MAGICAL/flow/python/PnR.py", line 106, in runRoute
+    self.routeParsePin(router, cktIdx, dirname+ckt.name+'.gr')  
+  File "/home/a/magical/MAGICAL/flow/python/PnR.py", line 261, in routeParsePin
+    conShape = self.adjustIoShape(ioshape, ckt.node(conNode).offset(), conCkt.layout().boundary(), ckt.node(conNode).flipVertFlag)
+  File "/home/a/magical/MAGICAL/flow/python/PnR.py", line 372, in adjustIoShape
+    assert yLo < yHi, "addShape, yLo > yHi"
+AssertionError: addShape, yLo > yHi

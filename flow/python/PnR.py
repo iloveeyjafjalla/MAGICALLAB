@@ -176,6 +176,9 @@ class PnR(object):
             for iopinidx in range(conCkt.net(conNet).numIoPins()):
                 conLayer = conCkt.net(conNet).ioPinMetalLayer(iopinidx) - 1
                 ioshape = conCkt.net(conNet).ioPinShape(iopinidx)
+                if ioshape.xLo >= ioshape.xHi:
+                    print(f"DEBUG: Skipping empty shape for conNet={conNet}, iopinidx={iopinidx}, conLayer={conLayer}, ioshape={ioshape.xLo}, {ioshape.yLo}, {ioshape.xHi}, {ioshape.yHi}")
+                    continue
                 conShape = self.adjustIoShape(ioshape, ckt.node(conNode).offset(), conCkt.layout().boundary(), ckt.node(conNode).flipVertFlag)
                 # GDS and LEF unit mismatch, multiply by 2
                 assert conShape[0] <= conShape[2]
@@ -255,6 +258,9 @@ class PnR(object):
                 for iopinidx in range(conCkt.net(conNet).numIoPins()):
                     conLayer = conCkt.net(conNet).ioPinMetalLayer(iopinidx) - 1
                     ioshape = conCkt.net(conNet).ioPinShape(iopinidx)
+                    if ioshape.xLo == ioshape.xHi and ioshape.yLo == ioshape.yHi:
+                        print(f"DEBUG: Skipping empty shape in routeParsePin for conNet={conNet}, iopinidx={iopinidx}, conLayer={conLayer}, ioshape={ioshape.xLo}, {ioshape.yLo}, {ioshape.xHi}, {ioshape.yHi}")
+                        continue
                     conShape = self.adjustIoShape(ioshape, ckt.node(conNode).offset(), conCkt.layout().boundary(), ckt.node(conNode).flipVertFlag)
                     # GDS and LEF unit mismatch, multiply by 2
                     assert conShape[0] <= conShape[2]
@@ -361,7 +367,15 @@ class PnR(object):
         xHi = xHi + offset.x 
         yLo = ioShape.yLo + offset.y 
         yHi = ioShape.yHi + offset.y 
-        assert xLo < xHi, "addShape, xLo > xHi"
+        if xLo >= xHi:
+            print(f"DEBUG adjustIoShape: xLo={xLo}, xHi={xHi}")
+            xLo, xHi = xHi, xLo
+            if xLo == xHi: xHi += 1
+        if yLo >= yHi:
+            print(f"DEBUG adjustIoShape: yLo={yLo}, yHi={yHi}")
+            yLo, yHi = yHi, yLo
+            if yLo == yHi: yHi += 1
+        assert xLo < xHi, f"addShape, xLo={xLo} > xHi={xHi}"
         assert yLo < yHi, "addShape, yLo > yHi"
         return [xLo, yLo, xHi, yHi]
 

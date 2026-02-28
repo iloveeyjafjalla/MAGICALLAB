@@ -1,0 +1,89 @@
+{
+    "layer": {
+        "PO": {
+            "pitch": 80,
+            "width": 14,
+            "direction": "V"
+        },
+        "FIN": {
+            "pitch": 42,
+            "width": 10,
+            "direction": "H"
+        },
+        "M1": {
+            "pitch": 80,
+            "width": 32,
+            "direction": "V"
+        },
+        "M2": {
+            "pitch": 84,
+            "width": 32,
+            "direction": "H"
+        },
+        "M3": {
+            "pitch": 80,
+            "width": 40,
+            "direction": "V"
+        },
+        "M4": {
+            "pitch": 84,
+            "width": 40,
+            "direction": "H"
+        },
+        "M5": {
+            "pitch": 144,
+            "width": 64,
+            "direction": "V"
+        },
+        "M6": {
+            "pitch": 144,
+            "width": 64,
+            "direction": "H"
+        },
+        "M7": {
+            "pitch": 144,
+            "width": 64,
+            "direction": "V"
+        },
+        "M8": {
+            "pitch": 144,
+            "width": 64,
+            "direction": "H"
+        },
+        "M9": {
+            "pitch": 256,
+            "width": 128,
+            "direction": "V"
+        },
+        "M10": {
+            "pitch": 256,
+            "width": 128,
+            "direction": "H"
+        },
+        "M11": {
+            "pitch": 512,
+            "width": 256,
+            "direction": "V"
+        },
+        "M12": {
+            "pitch": 1128,
+            "width": 872,
+            "direction": "H"
+        },
+        "M13": {
+            "pitch": 4800,
+            "width": 3600,
+            "direction": "V"
+        },
+        "M14": {
+            "pitch": 4800,
+            "width": 3600,
+            "direction": "H"
+        },
+        "M15": {
+            "pitch": 4800,
+            "width": 3600,
+            "direction": "V"
+        }
+    }
+}
